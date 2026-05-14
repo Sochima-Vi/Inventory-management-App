@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Node
+node_modules/
+dist/
+frontend/.vite/
+
+# Misc
+.DS_Store
+*.log
